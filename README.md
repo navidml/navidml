@@ -1,76 +1,59 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-dark.svg" width="100%" alt="Navid Bordbar — Data Scientist and AI Engineer. Turning raw data into reliable, intelligent systems.">
+</picture>
+
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Navid Bordbar — Data Scientist and AI Engineer" />
+  <a href="mailto:navid.b1515@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg"><img src="assets/btn-email-dark.svg" height="44" alt="Email"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/navid-bordbar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin-dark.svg" height="44" alt="LinkedIn"></picture></a>&nbsp;
+  <a href="https://www.kaggle.com/navidbordbar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-kaggle-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-kaggle-light.svg"><img src="assets/btn-kaggle-dark.svg" height="44" alt="Kaggle"></picture></a>&nbsp;
+  <a href="https://huggingface.co/navidbordbar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-huggingface-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-huggingface-light.svg"><img src="assets/btn-huggingface-dark.svg" height="44" alt="Hugging Face"></picture></a>
+</p>
+
+<br>
+
+<p align="center">
+  I work across the full applied-AI path — exploring and cleaning data, training and evaluating<br>
+  models for vision and language, and turning them into software that holds up outside the notebook.
 </p>
 
 <p align="center">
-  <a href="mailto:navid.b1515@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20talk-5EEAD4?style=for-the-badge&amp;logo=gmail&amp;logoColor=0D1117" alt="Email Navid" /></a>
-  <a href="https://www.linkedin.com/in/navid-bordbar"><img src="https://img.shields.io/badge/LinkedIn-Connect-7AA2F7?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Navid on LinkedIn" /></a>
-  <a href="https://www.kaggle.com/navidbordbar"><img src="https://img.shields.io/badge/Kaggle-Follow-A78BFA?style=for-the-badge&amp;logo=kaggle&amp;logoColor=white" alt="Navid on Kaggle" /></a>
-  <a href="https://huggingface.co/navidbordbar"><img src="https://img.shields.io/badge/Hugging%20Face-Follow-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=111827" alt="Navid on Hugging Face" /></a>
+  <sub><b>CURRENTLY SHARPENING</b> &nbsp;·&nbsp; computer vision &nbsp;·&nbsp; transformers &amp; LLMs &nbsp;·&nbsp; Django backends &nbsp;·&nbsp; n8n automation</sub>
 </p>
 
-<p align="center">
-  <strong>Python-first problem solver working across data, intelligent models, and practical software.</strong>
-</p>
+<br>
 
-## Profile
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/approach-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/approach-light.svg">
+  <img src="assets/approach-dark.svg" width="100%" alt="How I work: 01 Explore the data, 02 Model, 03 Evaluate honestly, 04 Engineer reliable software.">
+</picture>
 
-I'm **Navid Bordbar**, a **Data Scientist and AI Engineer** focused on turning raw data into useful, reliable systems.
+<br><br>
 
-My work and learning span the full applied-AI path: exploring and explaining data, training and evaluating machine-learning models, studying deep learning for vision and language, and connecting those capabilities to software and automated workflows.
+<a href="https://github.com/navidml/NaviLib">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-navilib-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/project-navilib-light.svg">
+    <img src="assets/project-navilib-dark.svg" width="100%" alt="Featured project: NaviLib — readable, reproducible workflows for tabular analysis and machine learning. pip install navilib">
+  </picture>
+</a>
 
-I value strong fundamentals, readable code, honest evaluation, and solutions that are practical beyond the notebook.
+<br><br>
 
-## What I Work On
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/toolkit-light.svg">
+  <img src="assets/toolkit-dark.svg" width="100%" alt="Toolkit — Engineering: Python, SQL, Django, Git, Linux, Jupyter. ML and DL: PyTorch, TensorFlow, scikit-learn, Hugging Face, OpenCV. Data: NumPy, pandas, SciPy, Matplotlib, Power BI, Excel. Automation: n8n, AI-assisted workflows.">
+</picture>
 
-| | Focus | What it means in practice |
-|:--:|---|---|
-| **01** | **Data & Analytics** | Data preparation, exploratory analysis, SQL, visualization, dashboards, and decision support |
-| **02** | **Machine Learning** | Supervised and unsupervised learning, model selection, evaluation, and deep-learning foundations |
-| **03** | **Vision & Language** | Image processing, computer vision, NLP, transformers, and language-model foundations |
-| **04** | **AI Engineering** | Python applications, Django backends, reproducible workflows, and intelligent automation with n8n |
+<br><br>
 
-## Technical Toolkit
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img src="assets/footer-dark.svg" width="100%" alt="Data, models, systems.">
+</picture>
 
-**Languages & engineering**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-**AI & machine learning**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=111827)
-
-**Data & automation**
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-
-## Current Focus
-
-- Advancing practical **Computer Vision** skills and deep-learning workflows.
-- Deepening **NLP, transformers, and language-model** foundations.
-- Building stronger backend engineering skills with **Django**.
-- Designing useful **n8n automation** and AI-assisted workflows.
-
-> I approach AI as a complete system: understand the data, choose the right model, evaluate it honestly, and engineer the surrounding software so it remains useful.
-
-<div align="center">
-
-### Open to learning, collaboration, and meaningful AI conversations.
-
-**[Email](mailto:navid.b1515@gmail.com) · [LinkedIn](https://www.linkedin.com/in/navid-bordbar) · [Kaggle](https://www.kaggle.com/navidbordbar) · [Hugging Face](https://huggingface.co/navidbordbar)**
-
-</div>
+<p align="center"><sub>Open to collaboration and meaningful AI conversations — <a href="mailto:navid.b1515@gmail.com">navid.b1515@gmail.com</a></sub></p>
