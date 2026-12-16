@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" width="100%" alt="Navid Bordbar — Data Scientist and AI Engineer. Turning raw data into reliable, intelligent systems.">
+  <img src="assets/hero-dark.svg" width="100%" alt="Navid Bordbar — AI Engineer and MD student. LLM applications, Persian NLP and healthcare AI.">
 </picture>
 
 <p align="center">
@@ -14,13 +14,25 @@
 <br>
 
 <p align="center">
-  I work across the full applied-AI path — exploring and cleaning data, training and evaluating<br>
-  models for vision and language, and turning them into software that holds up outside the notebook.
+  I build LLM applications and machine learning systems end to end: evaluation, deployment<br>
+  and cost control. I am also an <b>MD student at Iran University of Medical Sciences</b>,<br>
+  which helps me work with clinical data, privacy and safety.
 </p>
 
-<p align="center">
-  <sub><b>CURRENTLY SHARPENING</b> &nbsp;·&nbsp; computer vision &nbsp;·&nbsp; transformers &amp; LLMs &nbsp;·&nbsp; Django backends &nbsp;·&nbsp; n8n automation</sub>
-</p>
+<br>
+
+### Selected work
+
+| Project | What it does |
+| --- | --- |
+| **Persian university chatbot** | Answers only from the official regulation and cites the article and clause. |
+| **Clinical decision support** (co-developed) | Bilingual assistant with multi-LLM routing and medical evidence retrieval. |
+| **ANA HEp-2 pattern recognition** | PyTorch classification of immunofluorescence patterns, with patient-level splits. |
+| **Clinical ML** | Models on birth-registry and adverse drug reaction data, with leakage control. |
+| **Health screening platform** | Offline multi-station system delivered to a student health team. |
+| [**NaviLib**](https://pypi.org/project/navilib/) | Python library for tabular machine learning, published on PyPI. |
+
+<sub>Most repositories are private because they involve clinical or client data. Details on request.</sub>
 
 <br>
 
@@ -32,7 +44,7 @@
 
 <br><br>
 
-<a href="https://github.com/navidml/NaviLib">
+<a href="https://pypi.org/project/navilib/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/project-navilib-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/project-navilib-light.svg">
@@ -45,7 +57,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/toolkit-light.svg">
-  <img src="assets/toolkit-dark.svg" width="100%" alt="Toolkit — Engineering: Python, SQL, Django, Git, Linux, Jupyter. ML and DL: PyTorch, TensorFlow, scikit-learn, Hugging Face, OpenCV. Data: NumPy, pandas, SciPy, Matplotlib, Power BI, Excel. Automation: n8n, AI-assisted workflows.">
+  <img src="assets/toolkit-dark.svg" width="100%" alt="Toolkit — Python, SQL, FastAPI, Docker, RAG, AI agents, PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face, OpenCV, pandas, statsmodels, Streamlit">
 </picture>
 
 <br><br>

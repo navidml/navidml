@@ -119,7 +119,7 @@ def hero(t: dict) -> str:
     )
 
     chips, x = "", 56.0
-    for i, label in enumerate(["Python", "Machine Learning", "Vision", "NLP", "Automation"]):
+    for i, label in enumerate(["Python", "LLM", "Persian NLP", "Healthcare ML", "Vision"]):
         s, w = pill(x, 300, label, t, size=12, pad=12, h=30, highlight=(i == 0))
         chips += s
         x += w + 8
@@ -141,12 +141,12 @@ def hero(t: dict) -> str:
     body = panel(W, H, t) + f"""
 <g class="rise" style="animation-delay:.05s">
   <circle cx="62" cy="88" r="4" fill="{t["amber"]}"/>
-  <text x="76" y="93" class="mono" font-size="13" letter-spacing="2.6" fill="{t["accent"]}">DATA SCIENTIST / AI ENGINEER</text>
+  <text x="76" y="93" class="mono" font-size="13" letter-spacing="2.6" fill="{t["accent"]}">AI ENGINEER / MD STUDENT</text>
 </g>
 <text x="54" y="166" class="sans rise" style="animation-delay:.15s" font-size="60" font-weight="700" letter-spacing="-1.8" fill="{t["text"]}">Navid Bordbar</text>
 <g class="rise" style="animation-delay:.3s">
-  <text x="56" y="218" class="sans" font-size="23" fill="{t["muted"]}">Turning raw data into</text>
-  <text x="56" y="250" class="sans" font-size="23" font-weight="600" fill="{t["text"]}">reliable, <tspan fill="{t["accent"]}">intelligent</tspan> systems.</text>
+  <text x="56" y="218" class="sans" font-size="23" fill="{t["muted"]}">LLM applications, Persian NLP</text>
+  <text x="56" y="250" class="sans" font-size="23" font-weight="600" fill="{t["text"]}">and <tspan fill="{t["accent"]}">healthcare</tspan> AI.</text>
 </g>
 <g class="rise" style="animation-delay:.45s">{chips}</g>
 
@@ -169,7 +169,7 @@ def hero(t: dict) -> str:
 <circle class="ring" opacity="0" cx="{ex:.1f}" cy="{ey:.1f}" r="5" fill="none" stroke="{t["amber"]}" stroke-width="1.5"/>
 <circle class="end" cx="{ex:.1f}" cy="{ey:.1f}" r="5" fill="{t["amber"]}"/>
 """
-    return svg(W, H, "Navid Bordbar — Data Scientist and AI Engineer. Turning raw data into reliable, intelligent systems.", body, style)
+    return svg(W, H, "Navid Bordbar — AI Engineer and MD student. LLM applications, Persian NLP and healthcare AI.", body, style)
 
 
 # ----------------------------------------------------------------------- approach
@@ -230,7 +230,7 @@ def project(t: dict) -> str:
     label = "FEATURED PROJECT"
     body += f'<text x="48" y="58" class="mono" font-size="12" letter-spacing="2.6" fill="{t["accent"]}">{label}</text>'
     pill_x = 48 + len(label) * 12 * MONO_CHAR + len(label) * 2.6 + 14
-    s, _ = pill(pill_x, 41, "v0.5.0 on PyPI", t, size=11, pad=10, h=24)
+    s, _ = pill(pill_x, 41, "v0.5.1 on PyPI", t, size=11, pad=10, h=24)
     body += s
     body += f'<text x="46" y="110" class="sans" font-size="42" font-weight="700" letter-spacing="-1" fill="{t["text"]}">NaviLib</text>'
     for i, line in enumerate([
@@ -263,7 +263,7 @@ def project(t: dict) -> str:
                  f'<tspan fill="{t["term_text"]}">{escape(code)}</tspan></text>')
     cursor_x = tx + 20 + (4 + len(lines[-1][1])) * 13 * MONO_CHAR
     body += f'<rect class="cursor" x="{cursor_x:.1f}" y="{ty+56+4*26-12}" width="8" height="15" fill="{t["accent"]}"/>'
-    body += f'<text x="{tx+tw}" y="{ty+th+28}" text-anchor="end" class="mono" font-size="12" fill="{t["muted"]}">github.com/navidml/NaviLib  <tspan fill="{t["accent"]}">→</tspan></text>'
+    body += f'<text x="{tx+tw}" y="{ty+th+28}" text-anchor="end" class="mono" font-size="12" fill="{t["muted"]}">pypi.org/project/navilib  <tspan fill="{t["accent"]}">→</tspan></text>'
     style = """
 .line{animation:show .01s linear both}
 .cursor{animation:blink 1.1s steps(1) 2.4s infinite}
@@ -276,10 +276,10 @@ def project(t: dict) -> str:
 # ------------------------------------------------------------------------ toolkit
 def toolkit(t: dict) -> str:
     rows = [
-        ("ENGINEERING", ["Python", "SQL", "Django", "Git", "Linux", "Jupyter"]),
-        ("ML & DL", ["PyTorch", "TensorFlow", "scikit-learn", "Hugging Face", "OpenCV"]),
-        ("DATA", ["NumPy", "pandas", "SciPy", "Matplotlib", "Power BI", "Excel"]),
-        ("AUTOMATION", ["n8n", "AI-assisted workflows"]),
+        ("ENGINEERING", ["Python", "SQL", "FastAPI", "Docker", "Git", "Linux"]),
+        ("LLM & NLP", ["RAG", "AI agents", "LLM gateways", "Speech-to-text", "Persian OCR"]),
+        ("ML & DL", ["PyTorch", "TensorFlow", "scikit-learn", "XGBoost", "Hugging Face", "OpenCV"]),
+        ("DATA", ["NumPy", "pandas", "SciPy", "statsmodels", "Matplotlib", "Streamlit"]),
     ]
     W, H = 1000, 40 + len(rows) * 54
     body = panel(W, H, t, dots=False)
