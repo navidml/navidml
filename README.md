@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" width="100%" alt="Navid Bordbar — AI Engineer and MD student. LLM applications, Persian NLP and healthcare AI.">
+  <img src="assets/hero-dark.svg" width="100%" alt="Navid Bordbar — AI Engineer and MD student. LLM applications, NLP and healthcare AI.">
 </picture>
 
 <p align="center">
@@ -25,7 +25,7 @@
 
 | Project | What it does |
 | --- | --- |
-| **Persian university chatbot** | Answers only from the official regulation and cites the article and clause. |
+| **University regulation chatbot** | Answers only from the official regulation and cites the article and clause. |
 | **Clinical decision support** (co-developed) | Bilingual assistant with multi-LLM routing and medical evidence retrieval. |
 | **ANA HEp-2 pattern recognition** | PyTorch classification of immunofluorescence patterns, with patient-level splits. |
 | **Clinical ML** | Models on birth-registry and adverse drug reaction data, with leakage control. |
